@@ -32,17 +32,16 @@ The dataset was imported into Power BI using Power Query
 ## 8. Data Visualisations
 
 ### Cancer Status Distribution
-Screenshots/Cancer_Status.png
+Cancer_Status.png
 
 ### Gene One Expression
-Screenshots/Gene_One.png
+Gene_One.png
 
 ### Gene Two Expression
-Screenshots/Gene_Two.png
+Gene_Two.png
 
 ### Gene Expression Correlation
-Screenshots/Gene_Correlation.png
+Gene_Correlation.png
 
 ### Correlation Coefficient
-Screenshots/Correlation_Result.png
-
+Correlation_Result.png
