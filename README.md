@@ -2,8 +2,7 @@
 
 ## 1. Project Overview
 
-This project explores the relationship between gene expression.
-Levels and cancer status using Power BI
+This project explores the relationship between gene expression levels and cancer status using Power BI
 
 The analysis focuses on two variables, Gene One and Gene Two,
 to investigate how their expression patterns differ between cancer-positive and cancer-negative samples.
@@ -47,7 +46,7 @@ machine learning classification.
 ## 3. Tools used
 - Power BI Desktop
 - Power Query
-- DAX (Data Analysis Expression)
+- DAX (Data Analysis Expressions)
 ## 4. Data Preparation
 
 The dataset was imported into Power BI using Power Query
@@ -83,15 +82,13 @@ Average expression:
 - Cancer-negative: 6.6
 - Cancer-positive: 4.2
 
-Gene Two showed lower average expression in
-cancer-positive samples.
+Gene Two showed lower average expression in cancer-positive samples.
 
 ### Correlation Analysis
 
 Pearson correlation coefficient: r = -0.38
 
-This indicates a moderate negative linear relationship
-between Gene One and Gene Two expression.
+This indicates a moderate negative linear relationship between Gene One and Gene Two expression.
 
 ## 6. Limitations
 
@@ -140,3 +137,10 @@ to explore and visualise biological datasets.
 
 ### Correlation Coefficient
 [Correlation_Result.png](https://github.com/Gibs-dataprogress/Gene-Expression-Cancer-Analysis/blob/503c97dd3ed03e39cf8595d9a6fcb1c1a4b7a7c1/Correlation_Result.png)
+
+9. ### How to Explore This Project
+- Download the **Gene_Expression_Analysis.pbix file** from this repository. 
+- Open the file using Power BI Desktop. 
+- Explore the cancer status distribution and gene expression visualisations. 
+- Review the DAX measure used to calculate Pearson's correlation coefficient. 
+- Use the interactive charts to investigate relationships between gene expression and cancer status.
