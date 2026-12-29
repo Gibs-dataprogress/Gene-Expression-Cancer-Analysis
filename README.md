@@ -97,7 +97,7 @@ to explore and visualise biological datasets.
 ## 8. Data Visualisations
 
 ### Cancer Status Distribution
-Cancer_Status.png
+[Cancer_Status.png](https://github.com/Gibs-dataprogress/Gene-Expression-Cancer-Analysis/blob/main/Cancer_Status.png)
 
 ### Gene One Expression
 Gene_One.png
