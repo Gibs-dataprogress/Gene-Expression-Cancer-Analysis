@@ -100,13 +100,13 @@ to explore and visualise biological datasets.
 [Cancer_Status.png](https://github.com/Gibs-dataprogress/Gene-Expression-Cancer-Analysis/blob/main/Cancer_Status.png)
 
 ### Gene One Expression
-Gene_One.png
+[Gene_One.png](https://github.com/Gibs-dataprogress/Gene-Expression-Cancer-Analysis/blob/main/Gene_One.png)
 
 ### Gene Two Expression
-Gene_Two.png
+[Gene_Two.png](https://github.com/Gibs-dataprogress/Gene-Expression-Cancer-Analysis/blob/main/Gene_Two.png)
 
 ### Gene Expression Correlation
-Gene_Correlation.png
+[Expression correlation](https://github.com/Gibs-dataprogress/Gene-Expression-CancerAnalysis/blob/e44e335a446cb9e0f891f20be38e14cd9d1d83cb/Gene_Correlation.png)
 
 ### Correlation Coefficient
 [Correlation_Result.png](https://github.com/Gibs-dataprogress/Gene-Expression-Cancer-Analysis/blob/503c97dd3ed03e39cf8595d9a6fcb1c1a4b7a7c1/Correlation_Result.png)
