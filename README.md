@@ -8,6 +8,13 @@ Levels and cancer status using Power BI
 The analysis focuses on two variables, Gene One and Gene Two,
 to investigate how their expression patterns differ between cancer-positive and cancer-negative samples.
 
+## Data Source
+The dataset used in this project was obtained from Kaggle.
+- **Dataset:** Gene Expression and Cancer Status
+- **Source:** https://www.kaggle.com/datasets/brsahan/genomic-data-for-cancer
+- **Data type:** Gene expression measurements and cancer status labels
+- **Data origin:** To be confirmed from the dataset description
+
 ## 2. Objectives
 
 - Examine the distribution of cancer-positive and cancer-negative samples.
