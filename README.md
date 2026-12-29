@@ -22,6 +22,71 @@ to investigate how their expression patterns differ between cancer-positive and 
 
 The dataset was imported into Power BI using Power Query
 
+Data quality checks included:
+- Checking for missing values.
+- Identifying data errors.
+- Verifying column data types.
+- Examining data distributions.
+
+An Index column was created to identify individual
+samples in the scatter plot.
+
+## 5. Results
+
+### Cancer Status Distribution
+
+The dataset contained approximately equal numbers of
+cancer-positive and cancer-negative samples.
+
+### Gene One Expression
+
+Average expression:
+- Cancer-negative: 4.6
+- Cancer-positive: 6.6
+
+Gene One showed higher average expression in
+cancer-positive samples.
+
+### Gene Two Expression
+
+Average expression:
+- Cancer-negative: 6.6
+- Cancer-positive: 4.2
+
+Gene Two showed lower average expression in
+cancer-positive samples.
+
+### Correlation Analysis
+
+Pearson correlation coefficient: r = -0.38
+
+This indicates a moderate negative linear relationship
+between Gene One and Gene Two expression.
+
+## 6. Limitations
+
+- The analysis is descriptive.
+- Statistical significance was not assessed.
+- Correlation does not establish causation.
+- The biological significance of the findings requires
+  further investigation.
+
+## 7. Conclusion
+
+The analysis identified differences in average gene
+expression between cancer-positive and cancer-negative
+samples.
+
+Gene One showed higher average expression in
+cancer-positive samples, while Gene Two showed lower
+average expression.
+
+The overall correlation analysis identified a negative
+linear relationship between the two genes.
+
+These findings demonstrate how Power BI can be used
+to explore and visualise biological datasets.
+
 
 
 
